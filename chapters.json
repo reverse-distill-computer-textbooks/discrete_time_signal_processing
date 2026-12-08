@@ -1,0 +1,87 @@
+[
+  {
+    "file": "chapters/reading-plan.md",
+    "title": "Reading Plan",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Discrete-Time Signals and Systems",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · The z-Transform",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Sampling of Continuous-Time Signals",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Transform Analysis of Linear Time-Invariant Systems",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Structures for Discrete-Time Systems",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Filter Design Techniques",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · The Discrete Fourier Transform",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Computation of the Discrete Fourier Transform",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Fourier Analysis of Signals Using the Discrete Fourier Transform",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Parametric Signal Modeling",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Discrete Hilbert Transforms",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Cepstrum Analysis and Homomorphic Deconvolution",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "A · Random Signals",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "B · Continuous-Time Filters",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-c.md",
+    "title": "C · Original Practice and Answers",
+    "part": "Appendices"
+  }
+]

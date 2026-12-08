@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">Radix-2 FFT even and odd split</title>
+<desc id="d">A size N sequence is split into even and odd indexed sequences. Each takes a half-size FFT. Rotate the odd result and add or subtract to get the lower and upper spectral bins.</desc>
+<rect x="0" y="0" width="720" height="300" rx="15" fill="#edf4f8"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#235269"/></marker></defs>
+<g fill="#fff" stroke="#628da2" stroke-width="2">
+<rect x="25" y="117" width="115" height="66" rx="8"/>
+<rect x="203" y="48" width="180" height="71" rx="8"/>
+<rect x="203" y="190" width="180" height="71" rx="8"/>
+<rect x="475" y="95" width="215" height="112" rx="8"/>
+</g>
+<g fill="none" stroke="#235269" stroke-width="2" marker-end="url(#a)"><path d="M140 150H170V85H202"/><path d="M140 150H170V225H202"/><path d="M383 85H432V122H474"/><path d="M383 225H432V178H474"/></g>
+<g fill="#173d51" font-family="system-ui,sans-serif" text-anchor="middle"><text x="82" y="147" font-weight="600">x[n]</text><text x="82" y="165" font-size="13">N samples</text>
+<text x="293" y="78" font-weight="600">FFT of even indices</text><text x="293" y="100" font-size="14">E[k], N/2 values</text>
+<text x="293" y="220" font-weight="600">FFT of odd indices</text><text x="293" y="242" font-size="14">O[k], N/2 values</text>
+<text x="583" y="123" font-weight="600">Rotate odd result: Wᵏ O[k]</text>
+<text x="583" y="152" font-size="14">Lower half: E[k] + Wᵏ O[k]</text>
+<text x="583" y="178" font-size="14">Upper half: E[k] − Wᵏ O[k]</text></g>
+</svg>
