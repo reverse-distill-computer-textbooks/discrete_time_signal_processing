@@ -1,6 +1,6 @@
 # Discrete-Time Signal Processing: study companion
 
-Original study notes keyed to Alan V. Oppenheim and Ronald W. Schafer, *Discrete-Time Signal Processing*, third edition (Pearson, released 2009, ©2010, ISBN 9780131988422). The notes follow the printed reading order, with editorial labels for the numbered sections. Use the book for its full derivations, figures, and problem sets. No book exercises or solutions are reproduced.
+Original study notes keyed to Alan V. Oppenheim and Ronald W. Schafer, *Discrete-Time Signal Processing*, third edition (Pearson, released 2009, ©2010, ISBN 9780131988422). The notes follow the printed reading order, with editorial labels for the numbered sections. Each chapter is written to be studied on its own, with derivations, worked numerical examples, and practice problems with full solutions; the book remains the reference for its figures and problem sets. No book exercises or solutions are reproduced.
 
 ## Read and run
 

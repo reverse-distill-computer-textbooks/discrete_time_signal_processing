@@ -8,4 +8,4 @@ Use the z-transform and its region of convergence to reason about causality and 
 
 For the [Python FFT](../examples/fft_lab.py) and [Rust FFT](../examples/fft_lab.rs), predict the nonzero bins of a complex exponential before running the program. For the [Python acquisition lab](../examples/acquisition.py) and [Rust acquisition lab](../examples/acquisition.rs), predict which of two estimators changes its ADC code at the same bin boundary.
 
-The front matter and original problem sets are in the source textbook. The appendices here give original practice rather than reproducing answer keys.
+Each chapter note teaches its topics in full and ends with exam traps, a cheat sheet and solved practice problems. The book's own problem sets are not reproduced; the appendices add original practice instead of answer keys.
